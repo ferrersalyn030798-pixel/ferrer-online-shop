@@ -1,0 +1,15 @@
+{
+  "name": "ferrer-online-shop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:cobol": "cobc -x -free -o backend/order backend/order.cob",
+    "start": "node server.js",
+    "prestart": "npm run build:cobol",
+    "test": "node --test --test-concurrency=1",
+    "pretest": "npm run build:cobol"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

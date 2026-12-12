@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8fa">
+  <meta name="description" content="Discover thoughtfully chosen everyday fashion at CRISALYN'S CLOTHING STORE.">
+  <title>CRISALYN'S CLOTHING STORE | Everyday, beautifully styled</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#shop">Skip to collection</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Crisalyn's Clothing Store home">
+        <img src="/assets/logo.svg" alt="" width="58" height="58">
+        <span class="brand-name">
+          <strong>CRISALYN'S</strong>
+          <small>CLOTHING STORE</small>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#about">Our story</a>
+        <a class="bag-link" href="#order">
+          Your bag <span id="bag-count" aria-label="Items in bag">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> YOUR EVERYDAY, ELEVATED</p>
+        <h1 id="hero-title">A little more<br><em>you, every day.</em></h1>
+        <p class="hero-description">
+          Easy-to-love pieces, picked to bring a little joy to getting dressed.
+          Find your new everyday favourites.
+        </p>
+        <a class="button button-dark" href="#shop">Explore the collection <span aria-hidden="true">→</span></a>
+        <p class="hero-note">Thoughtful style. Feel-good prices.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit"></div>
+        <div class="hero-swatch swatch-one"></div>
+        <div class="hero-swatch swatch-two"></div>
+        <div class="hero-swatch swatch-three"></div>
+        <div class="hero-hanger">
+          <svg viewBox="0 0 220 170" role="presentation">
+            <path d="M108 45c-10-12-5-26 7-26 9 0 14 8 10 16" />
+            <path d="M120 43 26 119c-6 5-2 14 6 14h156c8 0 12-9 6-14l-74-60" />
+            <path d="M31 122h158" />
+          </svg>
+        </div>
+        <span class="hero-sticker">wear<br>what feels<br>like you</span>
+      </div>
+    </section>
+
+    <section id="shop" class="collection" aria-labelledby="collection-title">
+      <div class="collection-intro">
+        <div>
+          <p class="eyebrow"><span></span> THE LATEST EDIT</p>
+          <h2 id="collection-title">Find your <em>feel-good fit.</em></h2>
+        </div>
+        <p>Everyday pieces, endless ways to make them yours.</p>
+      </div>
+      <div id="products" aria-live="polite">
+        <p class="loading-message">Loading the collection…</p>
+      </div>
+    </section>
+
+    <section id="order" class="order-panel" aria-labelledby="order-title">
+      <div class="order-heading">
+        <p class="eyebrow"><span></span> YOUR PICKS</p>
+        <h2 id="order-title">Order summary</h2>
+        <p>Take one last look. Your total updates as you shop.</p>
+      </div>
+      <div class="order-details">
+        <div id="summary" aria-live="polite">
+          <p class="empty-bag">Your bag is waiting for something lovely.</p>
+        </div>
+        <div class="order-total">
+          <span>Total</span>
+          <strong id="total">₱0.00</strong>
+        </div>
+        <button id="place-order" class="button button-pink" type="button" disabled>
+          Place my order <span aria-hidden="true">→</span>
+        </button>
+        <p class="checkout-note">Stock is confirmed when you place your order.</p>
+      </div>
+      <p id="result" class="order-message" aria-live="assertive"></p>
+    </section>
+
+    <section id="about" class="about-strip">
+      <div class="about-mark" aria-hidden="true">C</div>
+      <div>
+        <p class="eyebrow"><span></span> A LITTLE NOTE FROM US</p>
+        <h2>Style should feel like <em>you.</em></h2>
+        <p>Thanks for shopping CRISALYN'S CLOTHING STORE. We hope you find a piece that makes an ordinary day feel special.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="/">CRISALYN'S <span>CLOTHING STORE</span></a>
+    <p>Made for your everyday.</p>
+    <a href="#shop">Back to collection ↑</a>
+  </footer>
+  <script src="/script.js" defer></script>
+</body>
+</html>

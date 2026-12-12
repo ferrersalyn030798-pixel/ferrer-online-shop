@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Crisalyn's Clothing Store hanger logo</title>
+  <circle cx="60" cy="60" r="56" fill="#f7dce5"/>
+  <circle cx="60" cy="60" r="50" fill="none" stroke="#d85e86" stroke-width="1.5"/>
+  <path d="M58 34c-8-10-4-20 5-20 7 0 11 6 8 12" fill="none" stroke="#211a1d" stroke-linecap="round" stroke-width="4"/>
+  <path d="M69 36 22 73c-4 3-2 9 4 9h68c6 0 8-6 4-9L62 50" fill="none" stroke="#211a1d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M28 75h64" fill="none" stroke="#d85e86" stroke-linecap="round" stroke-width="3"/>
+  <path d="M60 95c7-8 17-3 17 4 0 5-4 8-9 8-4 0-7-2-8-5-2 3-5 5-9 5-5 0-9-3-9-8 0-7 10-12 18-4Z" fill="#d85e86"/>
+</svg>

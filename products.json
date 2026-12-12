@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Basic T-Shirt",
+    "category": "T-shirts",
+    "price": 250,
+    "stock": 30,
+    "image": "/assets/products/basic-t-shirt.jpg",
+    "imageAlt": "Basic T-shirt styled for an everyday outfit"
+  },
+  {
+    "id": 2,
+    "name": "Printed T-Shirt",
+    "category": "T-shirts",
+    "price": 299,
+    "stock": 30,
+    "image": "/assets/products/printed-t-shirt.jpg",
+    "imageAlt": "Printed T-shirt in a casual fashion look"
+  },
+  {
+    "id": 3,
+    "name": "Oversized T-Shirt",
+    "category": "T-shirts",
+    "price": 350,
+    "stock": 25,
+    "image": "/assets/products/oversized-t-shirt.jpg",
+    "imageAlt": "Relaxed oversized T-shirt"
+  },
+  {
+    "id": 4,
+    "name": "Casual Pants",
+    "category": "Pants",
+    "price": 450,
+    "stock": 25,
+    "image": "/assets/products/casual-pants.jpg",
+    "imageAlt": "Casual pants styled as everyday wear"
+  },
+  {
+    "id": 5,
+    "name": "Wide Leg Pants",
+    "category": "Pants",
+    "price": 499,
+    "stock": 25,
+    "image": "/assets/products/wide-leg-pants.jpg",
+    "imageAlt": "Wide-leg trousers in a fashion outfit"
+  },
+  {
+    "id": 6,
+    "name": "Jogging Pants",
+    "category": "Pants",
+    "price": 399,
+    "stock": 30,
+    "image": "/assets/products/jogging-pants.jpg",
+    "imageAlt": "Comfortable jogger pants"
+  },
+  {
+    "id": 7,
+    "name": "Denim Shorts",
+    "category": "Shorts",
+    "price": 299,
+    "stock": 30,
+    "image": "/assets/products/denim-shorts.jpg",
+    "imageAlt": "Rows of denim shorts displayed at a clothing stall"
+  },
+  {
+    "id": 8,
+    "name": "Casual Shorts",
+    "category": "Shorts",
+    "price": 250,
+    "stock": 30,
+    "image": "/assets/products/casual-shorts.jpg",
+    "imageAlt": "Casual shorts styled for warm weather"
+  },
+  {
+    "id": 9,
+    "name": "Mini Skirt",
+    "category": "Skirts",
+    "price": 299,
+    "stock": 25,
+    "image": "/assets/products/mini-skirt.jpg",
+    "imageAlt": "Mini skirt in a contemporary fashion look"
+  },
+  {
+    "id": 10,
+    "name": "Long Skirt",
+    "category": "Skirts",
+    "price": 399,
+    "stock": 20,
+    "image": "/assets/products/long-skirt.jpg",
+    "imageAlt": "Floral maxi skirt shown as a full-length garment"
+  },
+  {
+    "id": 11,
+    "name": "Cargo Skirt",
+    "category": "Skirts",
+    "price": 450,
+    "stock": 20,
+    "image": "/assets/products/cargo-skirt.jpg",
+    "imageAlt": "Green full-length skirt shown in a product photograph"
+  },
+  {
+    "id": 12,
+    "name": "Denim Jacket",
+    "category": "Layers",
+    "price": 750,
+    "stock": 15,
+    "image": "/assets/products/denim-jacket.jpg",
+    "imageAlt": "Denim jacket in a casual fashion outfit"
+  },
+  {
+    "id": 13,
+    "name": "Sweater",
+    "category": "Layers",
+    "price": 499,
+    "stock": 20,
+    "image": "/assets/products/sweater.jpg",
+    "imageAlt": "Bright casual sweater styled for cool weather"
+  },
+  {
+    "id": 14,
+    "name": "Cardigan",
+    "category": "Layers",
+    "price": 450,
+    "stock": 20,
+    "image": "/assets/products/cardigan.jpg",
+    "imageAlt": "Chunky knit cardigan-style layer"
+  },
+  {
+    "id": 15,
+    "name": "Floral Dress",
+    "category": "Dresses",
+    "price": 550,
+    "stock": 20,
+    "image": "/assets/products/floral-dress.jpg",
+    "imageAlt": "White floral dress styled for a day out"
+  }
+]
