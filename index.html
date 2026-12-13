@@ -15,17 +15,18 @@
     <div class="header-inner">
       <a class="brand" href="/" aria-label="Crisalyn's Clothing Store home">
         <img src="/assets/logo.svg" alt="" width="58" height="58">
-        <span class="brand-name">
-          <strong>CRISALYN'S</strong>
-          <small>CLOTHING STORE</small>
-        </span>
+        <span class="brand-name"><strong>CRISALYN'S</strong><small>CLOTHING STORE</small></span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#shop">Shop</a>
-        <a href="#about">Our story</a>
-        <a class="bag-link" href="#order">
-          Your bag <span id="bag-count" aria-label="Items in bag">0</span>
+        <a href="#account">My account</a>
+        <a href="#wishlist">Saved</a>
+        <a id="admin-nav-link" class="hidden" href="#admin">Admin</a>
+        <a class="bag-link" href="#order" aria-label="Shopping bag">
+          <svg class="bag-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+          <span class="bag-label">Bag</span><span id="bag-count" aria-label="Items in bag">0</span>
         </a>
+        <button id="open-messages" class="button button-yellow" type="button">Message seller</button>
       </nav>
     </div>
   </header>
@@ -35,79 +36,151 @@
       <div class="hero-copy">
         <p class="eyebrow"><span></span> YOUR EVERYDAY, ELEVATED</p>
         <h1 id="hero-title">A little more<br><em>you, every day.</em></h1>
-        <p class="hero-description">
-          Easy-to-love pieces, picked to bring a little joy to getting dressed.
-          Find your new everyday favourites.
-        </p>
+        <p class="hero-description">Easy-to-love pieces, picked to bring a little joy to getting dressed. Find your new everyday favourites.</p>
         <a class="button button-dark" href="#shop">Explore the collection <span aria-hidden="true">→</span></a>
         <p class="hero-note">Thoughtful style. Feel-good prices.</p>
+        <p class="shipping-promo">FREE SHIPPING on orders ₱999 or more</p>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="hero-orbit"></div>
-        <div class="hero-swatch swatch-one"></div>
-        <div class="hero-swatch swatch-two"></div>
-        <div class="hero-swatch swatch-three"></div>
+        <div class="hero-orbit"></div><div class="hero-swatch swatch-one"></div>
+        <div class="hero-swatch swatch-two"></div><div class="hero-swatch swatch-three"></div>
         <div class="hero-hanger">
-          <svg viewBox="0 0 220 170" role="presentation">
-            <path d="M108 45c-10-12-5-26 7-26 9 0 14 8 10 16" />
-            <path d="M120 43 26 119c-6 5-2 14 6 14h156c8 0 12-9 6-14l-74-60" />
-            <path d="M31 122h158" />
-          </svg>
+          <svg viewBox="0 0 220 170" role="presentation"><path d="M108 45c-10-12-5-26 7-26 9 0 14 8 10 16"/><path d="M120 43 26 119c-6 5-2 14 6 14h156c8 0 12-9 6-14l-74-60"/><path d="M31 122h158"/></svg>
         </div>
         <span class="hero-sticker">wear<br>what feels<br>like you</span>
       </div>
     </section>
 
+    <section class="voucher-promo" aria-labelledby="voucher-promo-title">
+      <div><p class="eyebrow"><span></span> A LITTLE EXTRA FOR YOU</p><h2 id="voucher-promo-title">Vouchers &amp; perks</h2><p>Automatic free shipping on orders of ₱999 or more.</p></div>
+      <div id="voucher-list" class="voucher-list" aria-live="polite"></div>
+    </section>
+
+    <section class="featured" aria-label="Featured collections">
+      <div class="featured-heading"><p class="eyebrow"><span></span> THE GOOD STUFF</p><p>Fresh finds &amp; most-loved styles</p></div>
+      <div class="feature-columns">
+        <section><div class="section-heading"><h2>New arrivals</h2><a href="#shop">Shop all →</a></div><div id="new-arrivals" class="feature-grid"></div></section>
+        <section><div class="section-heading"><h2>Best sellers</h2><a href="#shop">Shop all →</a></div><div id="best-sellers" class="feature-grid"></div></section>
+      </div>
+    </section>
+
     <section id="shop" class="collection" aria-labelledby="collection-title">
       <div class="collection-intro">
-        <div>
-          <p class="eyebrow"><span></span> THE LATEST EDIT</p>
-          <h2 id="collection-title">Find your <em>feel-good fit.</em></h2>
-        </div>
+        <div><p class="eyebrow"><span></span> THE LATEST EDIT</p><h2 id="collection-title">Find your <em>feel-good fit.</em></h2></div>
         <p>Everyday pieces, endless ways to make them yours.</p>
       </div>
-      <div id="products" aria-live="polite">
-        <p class="loading-message">Loading the collection…</p>
+      <div class="shop-tools" aria-label="Search and filter products">
+        <label class="search-field"><span class="sr-only">Search products</span><input id="search" type="search" placeholder="Search styles, colours, categories…" autocomplete="off"></label>
+        <label>Category<select id="category-filter"><option value="">All categories</option></select></label>
+        <label>Price up to <span id="price-label">₱2,000</span><input id="price-filter" type="range" min="0" max="2000" step="50" value="2000"></label>
+        <label>Sort<select id="sort-filter"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A to Z</option><option value="newest">Newest first</option></select></label>
       </div>
+      <p id="shop-message" class="shop-message" aria-live="polite"></p>
+      <div id="products" aria-live="polite"><p class="loading-message">Loading the collection…</p></div>
+    </section>
+
+    <section id="wishlist" class="content-panel wishlist-panel" aria-labelledby="wishlist-title">
+      <div class="panel-heading"><p class="eyebrow"><span></span> THE ONES YOU LOVE</p><h2 id="wishlist-title">Your wishlist</h2></div>
+      <div id="wishlist-items" class="wishlist-items"><p class="muted-copy">Save a favourite with the heart button and it will be waiting here.</p></div>
     </section>
 
     <section id="order" class="order-panel" aria-labelledby="order-title">
       <div class="order-heading">
-        <p class="eyebrow"><span></span> YOUR PICKS</p>
-        <h2 id="order-title">Order summary</h2>
-        <p>Take one last look. Your total updates as you shop.</p>
+        <p class="eyebrow"><span></span> YOUR PICKS</p><h2 id="order-title">Your shopping bag</h2>
+        <p>Adjust quantities or remove a style. Stock is checked again when you place an order.</p>
       </div>
       <div class="order-details">
-        <div id="summary" aria-live="polite">
-          <p class="empty-bag">Your bag is waiting for something lovely.</p>
-        </div>
-        <div class="order-total">
-          <span>Total</span>
-          <strong id="total">₱0.00</strong>
-        </div>
-        <button id="place-order" class="button button-pink" type="button" disabled>
-          Place my order <span aria-hidden="true">→</span>
-        </button>
-        <p class="checkout-note">Stock is confirmed when you place your order.</p>
+        <div id="buy-now-note" class="buy-now-note hidden"><p>Buy Now checkout contains just the selected product. Your existing bag is saved temporarily.</p><button id="cancel-buy-now" class="text-button" type="button">Return to my bag</button></div>
+        <div id="summary" aria-live="polite"><p class="empty-bag">Your bag is waiting for something lovely.</p></div>
+        <div class="bag-options"><label><input id="paper-bag" type="checkbox"> Add a paper bag <span class="free-tag">FREE · ₱0.00</span></label></div>
+        <div class="voucher-row"><label for="promo-code">Voucher code</label><div><input id="promo-code" type="text" placeholder="WELCOME10" autocomplete="off"><button id="apply-voucher" class="button button-light" type="button">Apply</button></div><div id="checkout-vouchers" class="checkout-vouchers"></div><p id="voucher-message" aria-live="polite"></p></div>
+        <dl class="totals">
+          <div><dt>Subtotal</dt><dd id="subtotal">₱0.00</dd></div>
+          <div><dt>Discount</dt><dd id="discount">−₱0.00</dd></div>
+          <div><dt>Original shipping fee</dt><dd id="shipping-fee">₱0.00</dd></div>
+          <div><dt>Free shipping discount</dt><dd id="shipping-discount">−₱0.00</dd></div>
+          <div><dt>Shipping</dt><dd id="shipping">₱0.00</dd></div>
+          <div class="grand-total"><dt>Total</dt><dd id="total">₱0.00</dd></div>
+        </dl>
+        <p class="checkout-note">Paper bags are free and do not change your order total.</p>
       </div>
-      <p id="result" class="order-message" aria-live="assertive"></p>
+
+      <form id="checkout-form" class="checkout-form">
+        <div class="form-heading"><p class="eyebrow"><span></span> ALMOST YOURS</p><h3>Delivery &amp; payment</h3></div>
+        <p id="checkout-auth-note" class="muted-copy">Sign in or create an account before checkout so you can track your order.</p>
+        <div class="form-grid">
+          <label>Customer name<input name="customerName" required minlength="2" maxlength="100" autocomplete="name"></label>
+          <label>Contact number<input name="phone" required minlength="5" maxlength="40" autocomplete="tel"></label>
+          <label class="full-field">Delivery address<textarea name="address" required minlength="8" maxlength="500" autocomplete="street-address" rows="2"></textarea></label>
+          <label>Payment method<select id="payment-method" name="paymentMethod" required><option value="COD">Cash on Delivery (COD)</option><option value="Bank Transfer">Bank Transfer</option><option value="GCash">GCash</option><option value="Maya">Maya</option></select></label>
+          <div id="payment-instructions" class="payment-instructions full-field" aria-live="polite"></div>
+          <label id="reference-field" class="full-field hidden">Payment reference number<input name="referenceNumber" maxlength="100" placeholder="Enter your transfer reference"></label>
+          <label id="proof-field" class="full-field hidden">Proof of payment (optional)<input name="proof" type="file" accept="image/jpeg,image/png,image/webp"><small>JPG, PNG or WebP, up to 4 MB. Payment remains pending verification.</small></label>
+        </div>
+        <button id="place-order" class="button button-pink" type="submit" disabled>Place my order <span aria-hidden="true">→</span></button>
+        <p class="order-message" id="result" aria-live="assertive"></p>
+      </form>
+    </section>
+
+    <section id="account" class="content-panel account-panel" aria-labelledby="account-title">
+      <div class="panel-heading"><p class="eyebrow"><span></span> YOUR LITTLE CORNER</p><h2 id="account-title">Customer account</h2></div>
+      <div id="auth-forms" class="auth-columns">
+        <form id="login-form" class="auth-card"><h3>Welcome back</h3><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="button button-dark" type="submit">Sign in</button><p class="form-message" aria-live="polite"></p></form>
+        <form id="register-form" class="auth-card"><h3>New around here?</h3><label>Your name<input name="name" required minlength="2" maxlength="100" autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Password<input name="password" type="password" required minlength="8" autocomplete="new-password"></label><label>Contact number<input name="phone" maxlength="40" autocomplete="tel"></label><label>Saved delivery address<textarea name="address" maxlength="500" rows="2" autocomplete="street-address"></textarea></label><button class="button button-pink" type="submit">Create account</button><p class="form-message" aria-live="polite"></p></form>
+      </div>
+      <div id="account-details" class="hidden">
+        <div class="account-toolbar"><p id="welcome-user"></p><button id="sign-out" class="button button-light" type="button">Sign out</button></div>
+        <form id="profile-form" class="profile-form"><h3>Your profile &amp; saved address</h3><div class="form-grid"><label>Name<input name="name" required minlength="2" maxlength="100"></label><label>Contact number<input name="phone" maxlength="40"></label><label class="full-field">Delivery address<textarea name="address" maxlength="500" rows="2"></textarea></label></div><button class="button button-dark" type="submit">Save details</button><p class="form-message" aria-live="polite"></p></form>
+        <h3 class="subheading">Your orders &amp; tracking</h3><div id="order-history"></div>
+        <h3 class="subheading">Return &amp; refund request</h3>
+        <form id="refund-form" class="refund-form"><label>Order number<input name="orderNumber" required placeholder="CS-…"></label><label>Reason<textarea name="reason" required minlength="5" maxlength="1000" rows="2"></textarea></label><label>Supporting photo (optional)<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"><small>JPG, PNG or WebP, up to 4 MB.</small></label><button class="button button-light" type="submit">Submit request</button><p class="form-message" aria-live="polite"></p></form><div id="refund-history"></div>
+      </div>
+    </section>
+
+    <section id="admin" class="content-panel admin-panel hidden" aria-labelledby="admin-title">
+      <div class="panel-heading"><p class="eyebrow"><span></span> STORE MANAGEMENT</p><h2 id="admin-title">Admin dashboard</h2></div>
+      <div id="admin-metrics" class="metrics-grid"></div>
+      <div class="admin-columns">
+        <section><h3>Orders &amp; payments</h3><div id="admin-orders"></div></section>
+        <section><h3>Customers</h3><div id="admin-customers"></div></section>
+        <section><h3>Inventory &amp; products</h3><div id="admin-products"></div>
+          <form id="product-form" class="admin-form"><h4>Add product</h4><label>Name<input name="name" required maxlength="100"></label><label>Category<input name="category" required placeholder="Shirts, Pants, etc."></label><label>Price (₱)<input name="price" type="number" required min="0.01" step="0.01"></label><label>Stock per variation<input name="stock" type="number" required min="0" max="999" value="10"></label><label>Image<select name="image" required></select></label><label>Description<input name="description" maxlength="1000"></label><label>Colors (comma-separated)<input name="colors" value="Black, White, Rose"></label><label>Sizes (comma-separated)<input name="sizes" value="S, M, L, XL, 2XL, 3XL"></label><label class="check-label"><input name="newArrival" type="checkbox"> New arrival</label><label class="check-label"><input name="bestSeller" type="checkbox"> Best seller</label><button class="button button-pink" type="submit">Add product</button><p class="form-message" aria-live="polite"></p></form>
+        </section>
+        <section><h3>Shipping &amp; payment instructions</h3><form id="settings-form" class="admin-form"><label>Shipping fee (₱)<input name="shippingFee" type="number" min="0" max="100000" step="0.01" required></label><label>Bank transfer instructions<textarea name="bankTransfer" rows="2"></textarea></label><label>GCash instructions<textarea name="gcash" rows="2"></textarea></label><label>Maya instructions<textarea name="maya" rows="2"></textarea></label><label>Contact email<input name="contactEmail" type="email"></label><label>Contact phone<input name="contactPhone"></label><label>Contact hours<input name="contactHours"></label><button class="button button-dark" type="submit">Save settings</button><p class="form-message" aria-live="polite"></p></form>
+          <form id="voucher-form" class="admin-form"><h4>Create voucher</h4><label>Code<input name="code" required maxlength="30"></label><label>Discount type<select name="kind"><option value="percent">Percent off</option><option value="fixed">Fixed amount off</option><option value="freeShipping">Free shipping</option></select></label><label data-voucher-field="percent">Discount (%)<input name="percent" type="number" min="1" max="90" value="10"></label><label data-voucher-field="amount" class="hidden">Amount (₱)<input name="amount" type="number" min="0.01" max="1000000" step="0.01"></label><label>Expires (optional)<input name="expiresAt" type="datetime-local"></label><button class="button button-light" type="submit">Add voucher</button><p class="form-message" aria-live="polite"></p></form><div id="admin-vouchers"></div></section>
+        <section><h3>Return requests</h3><div id="admin-refunds"></div></section>
+        <section><h3>Seller inbox</h3><p class="muted-copy">Replies are saved in this store's local inbox; they are not emailed or delivered externally.</p><div id="admin-messages"></div></section>
+      </div>
+    </section>
+
+    <section id="support" class="support-panel">
+      <div class="panel-heading"><p class="eyebrow"><span></span> HERE TO HELP</p><h2>Questions? We've got you.</h2></div>
+      <div class="support-columns">
+        <div><h3>Frequently asked</h3>
+          <details><summary>How do I choose the right size?</summary><p>Check each product's size options. Contact us if you'd like help choosing a fit.</p></details>
+          <details><summary>When will my order arrive?</summary><p>Track status from your account. Delivery estimates depend on your location and are confirmed by the shop team.</p></details>
+          <details><summary>How do online payments work?</summary><p>Choose Bank Transfer, GCash, or Maya and enter your reference number. Your order remains pending verification until an admin reviews it. No payment is marked successful automatically.</p></details>
+          <details><summary>Can I request a return or refund?</summary><p>Submit your order number and reason from your account. The shop team will review and update your request status.</p></details>
+          <details><summary>Is the paper bag free?</summary><p>Yes. Add one to your bag for FREE (₱0.00).</p></details>
+        </div>
+        <form id="contact-form" class="contact-form"><h3>Contact us</h3><p id="contact-details" class="muted-copy">Placeholder contact details. Ask the store admin to update them.</p><label>Name<input name="name" required minlength="2" maxlength="100"></label><label>Email<input name="email" type="email" required></label><label>Your message<textarea name="message" rows="4" required minlength="5" maxlength="3000"></textarea></label><button class="button button-dark" type="submit">Send message</button><p class="form-message" aria-live="polite"></p></form>
+      </div>
     </section>
 
     <section id="about" class="about-strip">
       <div class="about-mark" aria-hidden="true">C</div>
-      <div>
-        <p class="eyebrow"><span></span> A LITTLE NOTE FROM US</p>
-        <h2>Style should feel like <em>you.</em></h2>
-        <p>Thanks for shopping CRISALYN'S CLOTHING STORE. We hope you find a piece that makes an ordinary day feel special.</p>
-      </div>
+      <div><p class="eyebrow"><span></span> A LITTLE NOTE FROM US</p><h2>Style should feel like <em>you.</em></h2><p>Thanks for shopping CRISALYN'S CLOTHING STORE. We hope you find a piece that makes an ordinary day feel special.</p></div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <a class="footer-brand" href="/">CRISALYN'S <span>CLOTHING STORE</span></a>
-    <p>Made for your everyday.</p>
-    <a href="#shop">Back to collection ↑</a>
-  </footer>
+  <footer class="site-footer"><a class="footer-brand" href="/">CRISALYN'S <span>CLOTHING STORE</span></a><p>Made for your everyday.</p><a href="#shop">Back to collection ↑</a></footer>
+  <dialog id="product-dialog" class="product-dialog"><button class="dialog-close" type="button" aria-label="Close">×</button><div id="dialog-content"></div></dialog>
+  <dialog id="message-dialog" class="message-dialog">
+    <button class="dialog-close message-close" type="button" aria-label="Close messages">×</button>
+    <div class="panel-heading"><p class="eyebrow"><span></span> WE'RE HERE TO HELP</p><h2>Message the seller</h2></div>
+    <p class="muted-copy">Messages are saved to the store's local inbox. This demo does not send email or promise an immediate reply.</p>
+    <div id="seller-conversation" class="seller-conversation" aria-live="polite"><p class="muted-copy">Start a conversation about products, orders, payments, shipping, or returns.</p></div>
+    <form id="seller-message-form" class="seller-message-form"><label>Your name (optional)<input name="name" maxlength="100" autocomplete="name"></label><label>Message<textarea name="message" rows="3" required minlength="2" maxlength="2000" placeholder="How can we help?"></textarea></label><div><button class="button button-yellow" type="submit">Send message</button><button id="refresh-messages" class="button button-light" type="button">Refresh replies</button></div><p class="form-message" aria-live="polite"></p></form>
+  </dialog>
   <script src="/script.js" defer></script>
 </body>
 </html>

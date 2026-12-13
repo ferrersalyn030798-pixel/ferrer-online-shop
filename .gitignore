@@ -1,3 +1,5 @@
 node_modules/
 backend/order
 data/inventory.json
+data/store.json
+data/uploads/

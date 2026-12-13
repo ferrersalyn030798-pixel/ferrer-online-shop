@@ -6,7 +6,12 @@
     "price": 250,
     "stock": 30,
     "image": "/assets/products/basic-t-shirt.jpg",
-    "imageAlt": "Basic T-shirt styled for an everyday outfit"
+    "imageAlt": "Basic T-shirt styled for an everyday outfit",
+    "description": "A soft, easy-to-style essential for everyday wear.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "White", "hex": "#f4f0ed"}, {"name": "Rose", "hex": "#c66b82"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": true,
+    "bestSeller": false
   },
   {
     "id": 2,
@@ -15,7 +20,12 @@
     "price": 299,
     "stock": 30,
     "image": "/assets/products/printed-t-shirt.jpg",
-    "imageAlt": "Printed T-shirt in a casual fashion look"
+    "imageAlt": "Printed T-shirt in a casual fashion look",
+    "description": "A playful printed tee that brings personality to your casual edit.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "White", "hex": "#f4f0ed"}, {"name": "Rose", "hex": "#c66b82"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": true,
+    "bestSeller": false
   },
   {
     "id": 3,
@@ -24,7 +34,12 @@
     "price": 350,
     "stock": 25,
     "image": "/assets/products/oversized-t-shirt.jpg",
-    "imageAlt": "Relaxed oversized T-shirt"
+    "imageAlt": "Relaxed oversized T-shirt",
+    "description": "A relaxed-fit favourite made for laid-back outfits and all-day comfort.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "White", "hex": "#f4f0ed"}, {"name": "Sage", "hex": "#8b9b81"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": true,
+    "bestSeller": false
   },
   {
     "id": 4,
@@ -33,7 +48,12 @@
     "price": 450,
     "stock": 25,
     "image": "/assets/products/casual-pants.jpg",
-    "imageAlt": "Casual pants styled as everyday wear"
+    "imageAlt": "Casual pants styled as everyday wear",
+    "description": "Versatile everyday trousers designed to pair with your favourite tops.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "Beige", "hex": "#cfb99f"}, {"name": "Navy", "hex": "#39465b"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 5,
@@ -42,7 +62,12 @@
     "price": 499,
     "stock": 25,
     "image": "/assets/products/wide-leg-pants.jpg",
-    "imageAlt": "Wide-leg trousers in a fashion outfit"
+    "imageAlt": "Wide-leg trousers in a fashion outfit",
+    "description": "Easy-flowing wide-leg trousers with an effortless, polished silhouette.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "Beige", "hex": "#cfb99f"}, {"name": "Olive", "hex": "#717556"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": true,
+    "bestSeller": false
   },
   {
     "id": 6,
@@ -51,7 +76,12 @@
     "price": 399,
     "stock": 30,
     "image": "/assets/products/jogging-pants.jpg",
-    "imageAlt": "Comfortable jogger pants"
+    "imageAlt": "Comfortable jogger pants",
+    "description": "Comfort-first joggers for relaxed days and everyday errands.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "Grey", "hex": "#969297"}, {"name": "Navy", "hex": "#39465b"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 7,
@@ -60,7 +90,12 @@
     "price": 299,
     "stock": 30,
     "image": "/assets/products/denim-shorts.jpg",
-    "imageAlt": "Rows of denim shorts displayed at a clothing stall"
+    "imageAlt": "Rows of denim shorts displayed at a clothing stall",
+    "description": "A warm-weather denim staple, easy to dress up or down.",
+    "colors": [{"name": "Denim Blue", "hex": "#667b91"}, {"name": "Black", "hex": "#242124"}, {"name": "Light Wash", "hex": "#a5b4c1"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 8,
@@ -69,7 +104,12 @@
     "price": 250,
     "stock": 30,
     "image": "/assets/products/casual-shorts.jpg",
-    "imageAlt": "Casual shorts styled for warm weather"
+    "imageAlt": "Casual shorts styled for warm weather",
+    "description": "Light, comfortable shorts made for sunny days and easy outfits.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "White", "hex": "#f4f0ed"}, {"name": "Beige", "hex": "#cfb99f"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": true,
+    "bestSeller": false
   },
   {
     "id": 9,
@@ -78,7 +118,12 @@
     "price": 299,
     "stock": 25,
     "image": "/assets/products/mini-skirt.jpg",
-    "imageAlt": "Mini skirt in a contemporary fashion look"
+    "imageAlt": "Mini skirt in a contemporary fashion look",
+    "description": "A modern mini skirt that adds a fun finish to everyday looks.",
+    "colors": [{"name": "Black", "hex": "#242124"}, {"name": "Denim Blue", "hex": "#667b91"}, {"name": "Rose", "hex": "#c66b82"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 10,
@@ -87,7 +132,12 @@
     "price": 399,
     "stock": 20,
     "image": "/assets/products/long-skirt.jpg",
-    "imageAlt": "Floral maxi skirt shown as a full-length garment"
+    "imageAlt": "Floral maxi skirt shown as a full-length garment",
+    "description": "A graceful, full-length skirt for days that call for a little extra flow.",
+    "colors": [{"name": "Ivory Floral", "hex": "#e9e0d1"}, {"name": "Black", "hex": "#242124"}, {"name": "Rose", "hex": "#c66b82"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 11,
@@ -96,7 +146,12 @@
     "price": 450,
     "stock": 20,
     "image": "/assets/products/cargo-skirt.jpg",
-    "imageAlt": "Green full-length skirt shown in a product photograph"
+    "imageAlt": "Green full-length skirt shown in a product photograph",
+    "description": "A statement cargo skirt with a relaxed shape and useful pocket details.",
+    "colors": [{"name": "Olive", "hex": "#717556"}, {"name": "Black", "hex": "#242124"}, {"name": "Beige", "hex": "#cfb99f"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": true,
+    "bestSeller": false
   },
   {
     "id": 12,
@@ -105,7 +160,12 @@
     "price": 750,
     "stock": 15,
     "image": "/assets/products/denim-jacket.jpg",
-    "imageAlt": "Denim jacket in a casual fashion outfit"
+    "imageAlt": "Denim jacket in a casual fashion outfit",
+    "description": "An easy layering piece that gives everyday outfits a timeless finish.",
+    "colors": [{"name": "Denim Blue", "hex": "#667b91"}, {"name": "Black", "hex": "#242124"}, {"name": "Light Wash", "hex": "#a5b4c1"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 13,
@@ -114,7 +174,12 @@
     "price": 499,
     "stock": 20,
     "image": "/assets/products/sweater.jpg",
-    "imageAlt": "Bright casual sweater styled for cool weather"
+    "imageAlt": "Bright casual sweater styled for cool weather",
+    "description": "A cosy knit layer for cooler days, styled with denim or your favourite skirt.",
+    "colors": [{"name": "Rose", "hex": "#c66b82"}, {"name": "Ivory", "hex": "#e9e0d1"}, {"name": "Sage", "hex": "#8b9b81"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 14,
@@ -123,7 +188,12 @@
     "price": 450,
     "stock": 20,
     "image": "/assets/products/cardigan.jpg",
-    "imageAlt": "Chunky knit cardigan-style layer"
+    "imageAlt": "Chunky knit cardigan-style layer",
+    "description": "A soft, versatile cardigan that makes layering feel effortless.",
+    "colors": [{"name": "Ivory", "hex": "#e9e0d1"}, {"name": "Black", "hex": "#242124"}, {"name": "Rose", "hex": "#c66b82"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": false,
+    "bestSeller": false
   },
   {
     "id": 15,
@@ -132,6 +202,11 @@
     "price": 550,
     "stock": 20,
     "image": "/assets/products/floral-dress.jpg",
-    "imageAlt": "White floral dress styled for a day out"
+    "imageAlt": "White floral dress styled for a day out",
+    "description": "A feminine floral dress made for sunny afternoons and special little moments.",
+    "colors": [{"name": "Ivory Floral", "hex": "#e9e0d1"}, {"name": "Rose", "hex": "#c66b82"}, {"name": "Navy", "hex": "#39465b"}],
+    "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+    "newArrival": true,
+    "bestSeller": false
   }
 ]
